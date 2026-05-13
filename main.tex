@@ -1,10 +1,12 @@
 \documentclass[12pt]{article}
 \usepackage{graphicx} % Required for inserting images
 \usepackage[margin=1in]{geometry}
-%page 1
+
 \title{Proposing a Framework for Determine the Optimal Algorithm in Classification Tasks According to the Size of the Input Data  }
 \author{Lamia Al-Alweshah \\\small Supervised by: Dr. Ahmed Alshalabi}
 \date{May 2026}
+
+
 \begin{document}
 \maketitle
 
@@ -37,36 +39,62 @@ Choosing the right machine learning algorithm for a particular classification ta
 \end{center}
 
 \subsection{Overview}
-\noindent \textbf {}
-
+\noindent \textbf{}
+Machine Learning has become an essential tool for extracting insights and predication for complex data in various fields, including healthcare, finance, and e-commerce. Among tasks of the machine learning, classification remains one of the most important, as it involves assigning predefined classifications to input data based on patterns extracted from the classified training data (Kotsiantis, 2006). The “No Free Lunch” (NFL) theory provide a basic theoretical view, no single algorithm can outperform all other algorithm on all possible problems (Wolpert & Macready, 1997). If an algorithm performs well in one category of problems, it must perform poorly in another category. This theory suggests that the performance of an algorithm depend heavily on the characteristics of the dataset, such as its size, the number of its features, and the distribution of its classes. Recent experimental studies have shown that the size of the dataset (sample size) is one of the most important factors affecting algorithm performance. In one of the studies which found that logistics regression requires 696 samples to achieve stable performance, while the random forest model requires 3404 samples. The XGBoost model requires 9960 samples, and neural network require 12298 samples (Silvey and Liu, 2024). Similarly, some studies showed that the XGBoost model is the most sensitive to the size of training sample, while SVM model is the least sensitive, achieving good results even with small sample. Therefore, this research focuses on comparing four common classification algorithms: K-Nearest Neighbors (KNN), Decision Tree (DT), Naïve Bayes (NB), and Logistic Regression (LR) across three datasets of different size to understand how dataset size affect algorithm performance.
 
 
 \subsection{Problem Statement}
-\noindent \textbf {}
+\noindent \textbf{}
+Despite the abundance of classification algorithms and their applications in various field, researchers and practitioner face a practical challenge in choosing the right algorithm for given dataset. The “No Free Lunch” theory proves that no single algorithm outperforms all other algorithms on all problem (Wolpert & Macready, 1997). Studies have shown that the size of the dataset significantly affects the performance of the algorithm, as the sample size requirements vary from algorithm to algorithm (Silvey & Liu, 2024; Kupidura et al., 2024). The practical problem is the lack of a simple and clear guide to help users, especially those how are not machine learning specialist, choose the most appropriate algorithm base on the size of their available dataset. This leads to: 
+•	Wasted time and effort testing unsuitable algorithms.
+•	Unnecessary consumption of computing resources.
+•	Suboptimal result due to choosing an algorithm that is not appropriate for the size of the dataset.
+Therefore, a study is needed that provides practical guidelines for algorithm selection based on dataset size.
 
 
 \subsection{Propose Statement}
 \noindent \textbf {}
-
+This quantitative experimental study aims to examine the relationship between dataset size and classification performance of multiple machine learning algorithm, and to provide a practical guide for algorithm selection based on sample size.
 
 \subsection{Research Questions}
 \noindent \textbf {}
+The study seeks to answer the following research questions:
+Main research question:
+How dose the size if dataset affect the classification performance of different machine learning algorithms (K-Nearest Neighbor, Descion Tree, Simple Bayesian algorithm, Logistic Regression), and what practical guidelines can be established for selecting algorithm based on sample size?
+Sub-question:
+SQ1: What is the classification accuracy of each algorithm on small, medium, and large datasets?
+SQ2: What is the training time for each algorithm on small, medium, and large datasets?
+SQ3: How dose the classification performance (accuracy and training time time) of each algorithm change as the dataset increases? 
+SQ4: Which algorithm is best suited (considering both accuracy and speed) for small, medium, and large datasets respectively?
 
 
 \subsection{Research Objectives}
 \noindent \textbf {}
+The overall objectives: to compare the classification performance of multiple machine learning algorithms on datasets of different sizes, and provide a practical guide to algorithm selection based on sample size. \\
+SO1: To measure the classification accuracy of each algorithm (KNN, Decision Tree, Naïve Bayes, Logistic Regression) on small, medium, and large datasets. \\ 
+SO2: To measure the training time of each algorithm on small, medium, and large datasets. \\
+SO3: To examine how classification performance (accuracy and training time) changes with increasing dataset size.\\
+SO4: To determine the most suitable algorithm for small, medium, and large datasets respectively. 
 
 
 \subsection{Significant of the Study}
 \noindent \textbf {}
+This study of great importance for several reason. \\
+On a theoretical level, this study contributes to algorithm selection by providing empirical evidence on the relationship between dataset size and classification performance. The “No Free Lunch” theory is further reinforced by illustrate how sample size affects algorithm performance (Wolpert & Macready, 1997). In addition, the recent literature on meta-data which provide a sample and practical to algorithm selection (Garouani, 2024; Cenikj et al., 2024; Nguyen et al., 2024). On a practical level, these results benefit many groups. For researcher and novice students, the proposed guide provide a quick reference for selecting a suitable classifier without having to manually test all algorithm. For data scientist and practitioners, following this guide can save time and computing resources. For faculty member how teach machine learning courses, the result can enable them to illustrate how dataset characteristics affect the algorithm performance. In resource-limited environments, this study offers a lightweight approach to algorithm selection that dose not require intensive experimentation or high-performance computing. 
 
 
 \subsection{Scope and Delimitation}
 \noindent \textbf {}
-
+This study is limited to comparing four classification algorithms: the K-Nearest Neighbors (KNN) algorithm, the Decision Tree (TD), the Simple Bayesian (NB) algorithm, and the Logistic Regression (LR). In addition, the study focuses on three standard reference datasets of different datasets sizes:  Iris dataset (150 sample, small), Wine dataset (178 sample, medium), and Breast Cancer dataset (569 sample, large). Performance is measured in terms of classification accuracy and training time. The study dose not include other algorithms such as deep learning models, Supporting Vectors Machines (SVM), Random Forest, XGBoost. It also doesn’t address other machine learning tasks such as regression and clustering. Additionally, no realistic datasets containing missing values or unbalanced categories were used, order to achieve a clear understanding under ideal conditions.
 
 \subsection{Limitations}
 \noindent \textbf {}
+The study has studied several limitations:\\
+1.	Use only standard datasets: this study uses three pure reference datasets that are free from missing values or noise.  The result may not be generalization to real-world.\\
+2.	Limited number of datasets: using only three datasets may not cover all possible data scenarios.\\
+3.	A limited number of algorithms : the study includes only four traditional algorithm;  more complex algorithm may differ in performance.\\
+4.	Hardware limitations: training time may vary depending on the device configuration.\\  
+5.	Limited performance metrics: the study focuses only on accuracy and training time. 
 
 
 \subsection{Definition of Key Term}
@@ -85,5 +113,32 @@ Choosing the right machine learning algorithm for a particular classification ta
 \subsection{Organization of the Thesis}
 \noindent \textbf {}
 
+
+
+\newpage
+\section{References}
+1. Adhikari, P. (2025). Machine learning classification: Evaluating performance across multiple datasets. *M.Sc. Thesis, Tampere University*.
+
+2. Ali, S., & Smith, K. A. (2006). On learning algorithm selection for classification. *Applied Soft Computing*, 6(2), 119-138.
+
+3. Cenikj, G., Nikolikj, A., Petelin, G., van Stein, N., Doerr, C., & Eftimov, T. (2024). A survey of meta-features used for automated selection of algorithms for black-box single-objective continuous optimization. *arXiv preprint*.
+
+4. Garouani, M. (2024). An experimental survey and perspective view on meta-learning for automated algorithms selection and parametrization. *arXiv preprint*.
+
+5. Kotsiantis, S. B. (2006). On learning algorithm selection for classification. *Applied Soft Computing*, 6(2), 119-138.
+
+6. Kupidura, P., K., A., & K., P. (2024). Comparative analysis of the performance of selected machine learning algorithms depending on the size of the training sample. *Reports on Geodesy and Geoinformatics*, 118(1), 53-69.
+
+7. Nguyen, M. H., Sun-Hosoya, L., & Guyon, I. (2024). Meta-learning from learning curves for budget-limited algorithm selection. *Pattern Recognition Letters*, 185, 225-231.
+
+8. Sheth, V., Tripathi, U., & Sharma, A. (2022). A comparative analysis of machine learning algorithms for classification purpose. *Procedia Computer Science*, 215, 422-431.
+
+9. Silvey, S., & Liu, J. (2024). Sample size requirements for popular classification algorithms in tabular clinical data: Empirical study. *Journal of Medical Internet Research*, 26, e60231.
+
+10. Sug, H. (2010). The effect of training set size for the performance of neural networks of classification. *WSEAS Transactions on Computers*, 9, 1297-1306.
+
+11. Wolpert, D. H., & Macready, W. G. (1997). No free lunch theorems for optimization. *IEEE Transactions on Evolutionary Computation*, 1(1), 67-82.
+
+12. Xu, S., Liu, W., Wu, C., & Li, J. (2024). CNN-HT: A two-stage algorithm selection framework. *Entropy*, 26(3), 262.
 
 \end{document}
