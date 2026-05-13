@@ -85,7 +85,7 @@ On a theoretical level, this study contributes to algorithm selection by providi
 
 \subsection{Scope and Delimitation}
 \noindent \textbf {}
-This study is limited to comparing four classification algorithms: the K-Nearest Neighbors (KNN) algorithm, the Decision Tree (TD), the Simple Bayesian (NB) algorithm, and the Logistic Regression (LR). In addition, the study focuses on three standard reference datasets of different datasets sizes:  Iris dataset (150 sample, small), Wine dataset (178 sample, medium), and Breast Cancer dataset (569 sample, large). Performance is measured in terms of classification accuracy and training time. The study dose not include other algorithms such as deep learning models, Supporting Vectors Machines (SVM), Random Forest, XGBoost. It also doesn’t address other machine learning tasks such as regression and clustering. Additionally, no realistic datasets containing missing values or unbalanced categories were used, order to achieve a clear understanding under ideal conditions.
+This study is limited to comparing four classification algorithms: the K-Nearest Neighbors (KNN) algorithm, the Decision Tree (TD), the Simple Bayesian (NB) algorithm, and the Logistic Regression (LR). In addition, the study focuses on three standard reference datasets of different datasets sizes:  Iris dataset (150 sample, small), Wine dataset (178 sample, medium), and Breast Cancer dataset (569 sample, large). Performance is measured in terms of classification accuracy and training time. The study dose not include other algorithms such as deep learning models, Supporting Vectors Machines (SVM), Random Forest, XGBoost. It also doesn’t address other machine learning tasks such as regression and clustering. Additionally, no realistic datasets containing missing values or unbalanced categories were used, order to achieve a clear understanding under ideal conditions. \\
 
 \subsection{Limitations}
 \noindent \textbf {}
@@ -94,24 +94,101 @@ The study has studied several limitations:\\
 2.	Limited number of datasets: using only three datasets may not cover all possible data scenarios.\\
 3.	A limited number of algorithms : the study includes only four traditional algorithm;  more complex algorithm may differ in performance.\\
 4.	Hardware limitations: training time may vary depending on the device configuration.\\  
-5.	Limited performance metrics: the study focuses only on accuracy and training time. 
+5.	Limited performance metrics: the study focuses only on accuracy and training time. \\
 
 
 \subsection{Definition of Key Term}
-\noindent \textbf {}
 
+\begin{table}[h!]
+    \centering
+    \caption{Definition of Key Term}
+    \label{tab:key_terms}
+    \begin{tabular}{|p{4.5 cm}|p{8.5 cm}|}
+    \hline
+    \textbf{Term} & \textbf{Definition}\\
+ 
+    \hline
+    \textbf{Machine Learning } &
+      A branch of artificial intelligence that enables systems to learn from data and improve performance on specific tasks without needing to be explicitly programmed. \\
+   \hline
+   \textbf{classification} &
+   Supervised learning is a task where the goal is to assign input cases to predefined categories based on their features. \\
+    \hline
+   \textbf{Dataset size / sample size} &
+   The number of cases in given dataset (small=150, medium=178, large=569).\\
+    \hline
+   \textbf{Classification Accuracy } &
+   The percentage of correctly predicated cases out of the total number of cases.\\
+    \hline
+   \textbf{Training Time} &
+The time (in seconds) required for an algorithm to learn from a training dataset.\\
+
+    \hline
+   \textbf{K-Nearest Neighbors (KNN)} & 
+   A simple algorithm classifies a data point based on the most common class among its K nearest neighbors.\\
+
+ \hline
+   \textbf{Decision Tree (DT)} &
+A tree-based algorithm that segments data based on feature values to arrive at classification decision. \\
+
+   \hline
+   \textbf{Naive Bayes (NB)} &
+A probabilistic algorithm based on Bayes’ theory assuming feature independency. \\
+
+    \hline
+   \textbf{Logistic Regression (LR)} &
+   A statistical algorithm that models the probability of belonging to particular category using logistic function.  \\
+   \hline
+    \end{tabular}
+  
+\end{table}
 
 
 \subsection{Research Hypotheses}
 \noindent \textbf {}
+The study tests the following null hypotheses at a significant level of α = 0.05:
+H₀₁ : there is no significant difference in classification accuracy between the four algorithm (KNN, TD, NB, LR) on small, medium, and large datasets.
+H₀₂: there is no significant difference in training time between the four algorithms on small, medium, and large datasets.
+H₀3 there is no statistically relationship between the size of the dataset and classification performance (accuracy and training time) of the four algorithms.
+H₀3 there is no algorithm consistently outperforms others in terms of accuracy and training time across all datasets.
 
 
 \subsection{Brief Methodology Overview}
 \noindent \textbf {}
+This study uses a quantitative experimental design. Four classification algorithms (KNN, Decision Tree, Naïve Bayes, Logistics Regression) will be applied to three standard datasets (Iris, Wine, Wisconsin Breast Cancer). Each dataset will be divided into two sets: a training set 70% and a test set 30%, using random sampling with fixed seed value 42 to ensure reproducibility. Each experimental will be repeated 10 times using different random seed. \\
+Performance will be measured using:
+Classification accuracy (using the accuracy score from the Scikit-learn library.
+Training time (using time.time() before and after model.fit())
+All experimental will be performed in python using the Scikit-learn library.
+The results will be analysis using descriptive statistics (mean, median, standard deviation) and comparative analysis (t-test, ANOVA) to determine the best performing algorithm for each size of datasets. 
 
 
 \subsection{Organization of the Thesis}
 \noindent \textbf {}
+This thesis consists of three chapter:
+Chapter One: presents the study through the background, statement of the problem, its purpose, research questions, objectives, importance, scope, limitations, definitions, hypotheses, an overview of the methodology, and the structure of the thesis.
+Chapter Two: reviews the literature related to the “No Free Lunch” theory, datasets size and algorithm performance, comparative studies, and meta-learning for algorithm selection.    
+Chapter Three: describes the research methodology including the research design, datasets, algorithms, experimental environment, and analysis plan.   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
