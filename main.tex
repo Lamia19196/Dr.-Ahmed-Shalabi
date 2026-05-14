@@ -46,9 +46,11 @@ Machine Learning has become an essential tool for extracting insights and predic
 \subsection{Problem Statement}
 \noindent \textbf{}
 Despite the abundance of classification algorithms and their applications in various field, researchers and practitioner face a practical challenge in choosing the right algorithm for given dataset. The “No Free Lunch” theory proves that no single algorithm outperforms all other algorithms on all problem (Wolpert & Macready, 1997). Studies have shown that the size of the dataset significantly affects the performance of the algorithm, as the sample size requirements vary from algorithm to algorithm (Silvey & Liu, 2024; Kupidura et al., 2024). The practical problem is the lack of a simple and clear guide to help users, especially those how are not machine learning specialist, choose the most appropriate algorithm base on the size of their available dataset. This leads to: 
-•	Wasted time and effort testing unsuitable algorithms.
-•	Unnecessary consumption of computing resources.
-•	Suboptimal result due to choosing an algorithm that is not appropriate for the size of the dataset.
+\begin{itemize}
+    \item Wasted time and effort testing unsuitable algorithms.
+    \item Unnecessary consumption of computing resources.
+    \item Suboptimal result due to choosing an algorithm that is not appropriate for the size of the dataset.
+\end{itemize}	
 Therefore, a study is needed that provides practical guidelines for algorithm selection based on dataset size.
 
 
@@ -61,11 +63,11 @@ This quantitative experimental study aims to examine the relationship between da
 The study seeks to answer the following research questions:
 Main research question:
 How dose the size if dataset affect the classification performance of different machine learning algorithms (K-Nearest Neighbor, Descion Tree, Simple Bayesian algorithm, Logistic Regression), and what practical guidelines can be established for selecting algorithm based on sample size?
-Sub-question:
-SQ1: What is the classification accuracy of each algorithm on small, medium, and large datasets?
-SQ2: What is the training time for each algorithm on small, medium, and large datasets?
-SQ3: How dose the classification performance (accuracy and training time time) of each algorithm change as the dataset increases? 
-SQ4: Which algorithm is best suited (considering both accuracy and speed) for small, medium, and large datasets respectively?
+Sub-question:\\
+SQ1: What is the classification accuracy of each algorithm on small, medium, and large datasets?\\
+SQ2: What is the training time for each algorithm on small, medium, and large datasets?\\
+SQ3: How dose the classification performance (accuracy and training time time) of each algorithm change as the dataset increases? \\
+SQ4: Which algorithm is best suited (considering both accuracy and speed) for small, medium, and large datasets respectively? \\
 
 
 \subsection{Research Objectives}
@@ -90,12 +92,15 @@ This study is limited to comparing four classification algorithms: the K-Nearest
 \subsection{Limitations}
 \noindent \textbf {}
 The study has studied several limitations:\\
-1.	Use only standard datasets: this study uses three pure reference datasets that are free from missing values or noise.  The result may not be generalization to real-world.\\
-2.	Limited number of datasets: using only three datasets may not cover all possible data scenarios.\\
-3.	A limited number of algorithms : the study includes only four traditional algorithm;  more complex algorithm may differ in performance.\\
-4.	Hardware limitations: training time may vary depending on the device configuration.\\  
-5.	Limited performance metrics: the study focuses only on accuracy and training time. \\
+\begin{enumerate}
+    \item Use only standard datasets: this study uses three pure reference datasets that are free from missing values or noise.  The result may not be generalization to real-world.
+    \item Limited number of datasets: using only three datasets may not cover all possible data scenarios.
+    \item A limited number of algorithms : the study includes only four traditional algorithm;  more complex algorithm may differ in performance.
+    \item Hardware limitations: training time may vary depending on the device configuration.
+    \item Limited performance metrics: the study focuses only on accuracy and training time.
+\end{enumerate}
 
+\newpage
 
 \subsection{Definition of Key Term}
 
@@ -117,20 +122,7 @@ The study has studied several limitations:\\
    \textbf{Dataset size / sample size} &
    The number of cases in given dataset (small=150, medium=178, large=569).\\
     \hline
-        \end{tabular}
-  
-\end{table}
-    \newpage
 
- 
-    \centering
-Table 1: Definition of Key Term
-    \label{tab:key_terms}
-    \begin{tabular}{|p{4.5 cm}|p{8.5 cm}|}
-    \hline
-    \textbf{Term} & \textbf{Definition}\\
- 
-    \hline
    \textbf{Classification Accuracy } &
    The percentage of correctly predicated cases out of the total number of cases.\\
     \hline
@@ -154,7 +146,6 @@ A probabilistic algorithm based on Bayes’ theory assuming feature independency
    A statistical algorithm that models the probability of belonging to particular category using logistic function.  \\
    \hline
     \end{tabular}
-  
 \end{table}
 
 
@@ -182,7 +173,19 @@ The results will be analysis using descriptive statistics (mean, median, standar
 This thesis consists of three chapter:
 Chapter One: presents the study through the background, statement of the problem, its purpose, research questions, objectives, importance, scope, limitations, definitions, hypotheses, an overview of the methodology, and the structure of the thesis.
 Chapter Two: reviews the literature related to the “No Free Lunch” theory, datasets size and algorithm performance, comparative studies, and meta-learning for algorithm selection.    
-Chapter Three: describes the research methodology including the research design, datasets, algorithms, experimental environment, and analysis plan.   
+Chapter Three: describes the research methodology including the research design, datasets, algorithms, experimental environment, and analysis plan. 
+
+\newpage
+
+
+\vspace*{\fill}
+\begin{center}
+    \Huge \textbf{Chapter Two} \\
+    \vspace{0.5 cm}
+    \Large Literature Review
+\end{center}
+\vspace*{\fill}
+\newpage
 
 
 
