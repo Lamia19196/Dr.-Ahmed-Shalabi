@@ -14,7 +14,12 @@
 \newpage
 %page 2
 
-\noindent \textbf{Abstract}
+
+\clearpage
+\begin{center}
+    \large \textbf{Abstract} 
+    \vspace{1em}
+\end{center}
 Choosing the right machine learning algorithm for a particular classification task remains a critical challenge for researchers and practitioners, especially due to the variability in algorithm performance across different datasets. The "no free lunch" theory states that no single algorithm can outperform all other algorithm on all possible problems. Among many factors that affect algorithm performance, the size of the dataset has emerged as one of the most important determinants. Recent experimental studies have shown that different classification algorithms require varying sample sizes to achieve stable performance. This research proposes a quantitative experimental study aimed at comparing the classification performance of four common algorithms in the field of machine learning : K-Nearest Neighbor(KNN), Decision Tree (DT), Naive Bayes (NB), and Logistic Regression (LR). The study will be conducted on three standard reference datasets, Iris (150 samples, small), Wine (178 samples, medium), Breast Cancer Wisconsin (569 sample, large). The algorithm performance will be measured using two key metrics: classification accuracy and training time. Each experiment will be repeated ten times using different initial random values to ensure statistical reliability. The expected results of this study include: (1) a systematic comparison of the four algorithms across three different datasets sizes, (2) an analysis of the relationship between dataset size and algorithm performance, and (3) a practical guide to algorithm selection based on sample size. These results are expected to contribute to the growing research on algorithm selection, particularly in the context of meta-learning and automated machine learning. The proposed practical guide will help researchers and non-specialist select appropriate classification algorithms without the need for extensive manual experimentation, thus saving computing resource and time. 
 
 \vspace{0.5 cm}
@@ -242,9 +247,64 @@ The “No Free Lunch” assert that there is no universally optimal algorithm \c
 This study follows a quantitative approach in the field of computing, where the performance of classification algorithms is transformed into repeatable numerical measurements according to predefined decision rules \cite{Sug2010} \cite{Wolpert1997}. The study compares four classification algorithms (KNN, Decision Tree, Naive Bayes, Logistics Regression) across three datasets of different sizes using two numerical metrics: classification accuracy and training time. According to the classification in supervisor’s guide, this study falls under the machine learning systems track. The numerical results are derived from running machine learning models on standard references datasets, not from human participants of numerical data. The analysis unit is a single run of the algorithm on specific dataset. The observation unit is the recorded performance value (accuracy or training time) for each run. Two main metrics are used: classification accuracy (the percentage of correct predication) and training time (the time in seconds required to train the algorithm).
 
 \subsection{Research Design}
-This study adopts a modular design, aiming to compare the performance of multiple classification algorithms on different datasets under controlled and reproducible conditions [2][9]. The independent variables are type of algorithm (K-nearest Neighbor algorithm, Decision Tree algorithm, Simple Bayes, Logistics Regression) and the size of the datasets (small, medium, large). The dependent variables are classification accuracy (%) and training time (in seconds).
+This study employs a quantitative experimental design specifically a benchmarking methodology. This design is the most suitable for evaluating the performance of algorithms and computing systems under varying conditions (in this case, data size). 
+\begin{itemize}
+    \item Analysis unit: implementing a classification algorithm (running the algorithm) on a specific dataset.
+    \item Implementing path:  the research follow an “algorithm evaluation path”, where the independent variables (algorithms and data size) and dependent variables (metrics) are predetermined to ensure objectivity and avoid bias before the experimental phase begins.
+\end{itemize}
+
+\subsection{Proposed Framework}
+The proposed framework is based on the premise that there is no absolutely perfect algorithm, as stated by the “No Free Lunch” theory \cite{Wolpert1997}. This framework automates the selection process through three functional stages: 
+\begin{enumerate}
+    \item Profiling stage: classifying input data into three categories (small, medium, large) based on sample size.
+    \item Evaluation stage: implementation of the four selected algorithm (KNN, DT, NB, and LR) and measurement of their sensitivity to changes in data size \cite{Garouani2024}\cite{Kotsiantis2006}.
+    \item The reasoning stage: recommending the optimal algorithm that achieves the best balance between classification accuracy and computational efficiency for each size class \cite{Xu2024}.
+\end{enumerate}
+	    
+\subsection{ Dataset selection}
+To ensure the generalization of the results, three standard reference datasets from diverse field were selected to represent different data scales.
+\begin{itemize}
+    \item The Iris dataset: representing the small scale (150 samples) for testing the stability of algorithm with limited data \cite{Sug2010}.
+    \item Wine dataset: represents the average scale (178 samples) for observing changes in performance.
+    \item The Breast Cancer Wisconsin dataset: represents the large scale (569 samples) for assessing the scalability of algorithms in more complex scenarios \cite{Silvey2024}.
+\end{itemize}
 
 
+\subsection{Experimental Setup and Protocol}
+To ensure high reproducibility the following technical constraints were implemented: 
+\begin{itemize}
+    \item Hardware and Software: experiments were conducted on a windows 8.1 environment using python and the Scikit-learn library.
+    \item Data segmentation: each dataset was divided into 70% for training and 30% for testing.
+    \item Replication protocol: to reduce random error, each experiment was repeated 10 times using different random seeds, the final results were reported as the average of these experiments \cite{Adhikari2025}\cite{Sheth2022}.
+\end{itemize}
+
+\subsection{Performance Metrics}
+The optimization of an algorithm is measured based on two main indicators: 
+\begin{itemize}
+    \item Classification accuracy: to measure the quality of the predication and how well the algorithm is suited to given dataset \cite{Kupidura2024}.
+    \item Training time: to measure computational efficiency, which becomes a critical factor as the volume of data increase \cite{Ali2006}\cite{Sug2010}.
+\end{itemize}
+
+\subsection{Analysis and Methodological Accuracy Plan}
+\begin{itemize}
+    \item Learning curves: the relationship between sample size and error rate will be analyzed to understand the behavior of each algorithm under data pressure \cite{Nguyen2024}. 
+    \item Validity threats: internal validity is maintained through standardized preprocessing (such as expansion) and corrective technical environment, external validity is addressed using dataset from diverse fields (medical, botanical, chemical) \cite{Cenikj2024}.   
+\end{itemize}
+  
+\newpage
+\clearpage
+\begin{center}
+    \large \textbf{Conclusion} 
+    \vspace{1 em}
+\end{center}
+This research successfully proposed and evaluated a structured quantitative framework for determining the optimal classification algorithm based on the size of the input data, thus confirming the basic principle of the “No Free Lunch” theory. Using a rigorous standard protocol replicated across ten independent experiments. Four leading algorithms (K-Nearest Neighbor KNN, Decision Tree DT, Naive Bayes NB, and Logistics Regression LR) were tested on small, medium, and large standard datasets. The experimental results yielded the following crucial insights into the framework selection strategy: 
+\begin{itemize}
+    \item For small dataset (Iris): KNN emerged as the optimal choice, achieving the highest predicative quality with an average accuracy of 95.56%.
+    \item From medium dataset (Wine): Logistic Regression (LR) performed the best, outperforming the frame selection strategy with an average accuracy of 98.70%. 
+    \item For large datasets (Breast Cancer):  Logistic Regression (LR) maintained its leading position, achieving the highest classification accuracy of 97.66%.
+\end{itemize}
+ 
+At the same time, the Naive Bayes (NB) algorithm has consistently proven to be the most computationally efficient model at medium and large scales, maintaining extremely fast training times (0.00131 seconds and 0.00214 seconds, respectively) even as data complexity increases. In conclusion this framework spares developers and researchers the tedious process of trial and error. By linking the size of the data to the strengths of a specific algorithm, it provides a reliable, reproducible, and data-driven guide to confidently deploying the most accurate and computationally optimal model.  
 
 
 
@@ -306,7 +366,10 @@ Xu, S., Liu, W., Wu, C., & Li, J. (2024). CNN-HT: A two-stage algorithm selectio
 
 
 \end{thebibliography}
-
-
+\newpage{}
+\noindent \textbf{Appendix}
+\\
+\centering
+\includegraphics[width=1\textwidth , height=0.6\textheight]{data.jpg} 
 
 \end{document}
