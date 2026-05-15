@@ -186,13 +186,39 @@ Chapter Three: describes the research methodology including the research design,
 \end{center}
 \vspace*{\fill}
 \newpage
+\begin{center}
+    \Huge\section {Chapter 2: Literature Review}
+\end{center}
+\noindent \textbf{This chapter reviews the literature on the selection of machine learning algorithms for classification, with a focus on the relationship between dataset size and algorithm performance. It addresses the “No Free Lunch” theory [11], the effect of sample size on algorithm performance [6][9], comparative studies [2][5][8], meta-learning approaches [3][4][7][12], and affect of training set on neural networks [10]. This chapter concludes by identifying research gaps and presenting conceptual framework.\\}
+
+\subsection{No Free Lunch Theory}
+The “No Free Lunch” theory state that no algorithm can outperform all other algorithm in all type of problem [11]. If an algorithm performs well in one category of problem, it must perform poorly in another. This mean that there is no single classifier that is the best in the world, and that the performance of algorithm depends on characteristics of the dataset such as its size. The number of its feature, and the distribution of its classes [2][5].
+
+\subsection{comparative studies}
+four algorithms were compared (Decision Tree, K-Nearest Neighbor algorithm, Support Vector Machine, and Simple Bayes algorithm) on five datasets, and found that Simple Bayes algorithm was the most efficient [8].
+
+\subsection{Meta-Learning for algorithm selection }
+
+Meta-learning involves leveraging past experience to recommend algorithm [4]. It consists of three stages: meta-feature extraction, a meta-model construction, and algorithm recommendation [3][4]. Meta-feature classified into simple, statistical, and information theory [3]. Other studies used the budget-limited selection learning curves, showing improvement compared to the baseline models [7]. Some studies proposed a two-stage CNN-HT framework achieving 98.8% accuracy after feature selection.
+
+\subsection{Research Gaps}
+Four research gaps were identified:
+\begin{enumerate}
+    \item Most comparative studies lack a systematic investigation into the effect of dataset size on algorithm performance [1][2][8].
+    \item There are no simple practical guidelines for non-experts to choose algorithms based on data size [6][9][11].
+    \item Advanced learning methods are complex and consume many resources [3][4][7][12].
+    \item There is no integrated framework that provides a clear recommendation across different sample size [6][10].  
+\end{enumerate}
+This study aims to fill these gaps by comparing four algorithms on three size of datasets and providing simple guidelines for selection.
+
+\subsection{Conceptual Framework}
+The conceptual framework includes independent variables (algorithm types: KNN, Decision Tree, Simple Bayes, Logistic Regression; dataset: small =150, medium =178, large=569) and dependent variables (classification accuracy, training time). Simpler algorithms are expected to perform well on small datasets, while more complex algorithms require large samples [9]. The training time increase as the complexity of the algorithm increases [2][8]. The relationship between dataset size and performance is non-linear [6][10].
+
+\subsection{Summary}
+The “No Free Lunch” assert that there is no universally optimal algorithm [11]. The size of the dataset critically affects performance, as different algorithms require different sample sizes [6][9]. Meta-learning offers solution but is complex [3][4][7][12]. Four research gaps were identified, and a conceptual framework was presented to guide this study.
 
 
-
-
-
-
-
+\newpage
 
 
 
