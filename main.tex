@@ -2,12 +2,13 @@
 \usepackage{graphicx} % Required for inserting images
 \usepackage[margin=1in]{geometry}
 
-\title{Proposing a Framework for Determine the Optimal Algorithm in Classification Tasks According to the Size of the Input Data  }
-\author{Lamia Al-Alweshah \\\small Supervised by: Dr. Ahmed Alshalabi}
-\date{May 2026}
 
 
 \begin{document}
+\vspace {5 cm}
+\title{\Huge \textbf{ Proposing a Framework for Determine the Optimal Algorithm in Classification Tasks According to the Size of the Input Data}  }
+\author{Lamia Al-Alweshah \\\small Supervised by: Dr. Ahmed Alshalabi}
+\date{May 2026}
 \maketitle
 
 
@@ -18,7 +19,7 @@
 \clearpage
 \begin{center}
     \large \textbf{Abstract} 
-    \vspace{1em}
+    \vspace{1 em}
 \end{center}
 Choosing the right machine learning algorithm for a particular classification task remains a critical challenge for researchers and practitioners, especially due to the variability in algorithm performance across different datasets. The "no free lunch" theory states that no single algorithm can outperform all other algorithm on all possible problems. Among many factors that affect algorithm performance, the size of the dataset has emerged as one of the most important determinants. Recent experimental studies have shown that different classification algorithms require varying sample sizes to achieve stable performance. This research proposes a quantitative experimental study aimed at comparing the classification performance of four common algorithms in the field of machine learning : K-Nearest Neighbor(KNN), Decision Tree (DT), Naive Bayes (NB), and Logistic Regression (LR). The study will be conducted on three standard reference datasets, Iris (150 samples, small), Wine (178 samples, medium), Breast Cancer Wisconsin (569 sample, large). The algorithm performance will be measured using two key metrics: classification accuracy and training time. Each experiment will be repeated ten times using different initial random values to ensure statistical reliability. The expected results of this study include: (1) a systematic comparison of the four algorithms across three different datasets sizes, (2) an analysis of the relationship between dataset size and algorithm performance, and (3) a practical guide to algorithm selection based on sample size. These results are expected to contribute to the growing research on algorithm selection, particularly in the context of meta-learning and automated machine learning. The proposed practical guide will help researchers and non-specialist select appropriate classification algorithms without the need for extensive manual experimentation, thus saving computing resource and time. 
 
@@ -40,7 +41,7 @@ Choosing the right machine learning algorithm for a particular classification ta
 %page 4
 
 \begin{center}
-    \Huge\section {Chapter 1: Introduction}
+    \Huge\section {Introduction}
 \end{center}
 
 \subsection{Overview}
@@ -59,7 +60,7 @@ Despite the abundance of classification algorithms and their applications in var
 Therefore, a study is needed that provides practical guidelines for algorithm selection based on dataset size.
 
 
-\subsection{Propose Statement}
+\subsection{Purpose Statement}
 \noindent \textbf {}
 This quantitative experimental study aims to examine the relationship between dataset size and classification performance of multiple machine learning algorithm, and to provide a practical guide for algorithm selection based on sample size.
 
@@ -110,7 +111,9 @@ The study has studied several limitations:\\
 \subsection{Definition of Key Term}
 
 \begin{table}[h!]
-    \centering
+    \begin{center}
+        
+
     \caption{Definition of Key Term}
     \label{tab:key_terms}
     \begin{tabular}{|p{4.5 cm}|p{8.5 cm}|}
@@ -151,30 +154,34 @@ A probabilistic algorithm based on Bayes’ theory assuming feature independency
    A statistical algorithm that models the probability of belonging to particular category using logistic function.  \\
    \hline
     \end{tabular}
+        \end{center}
 \end{table}
 
 
-\subsection{Research Hypotheses}
+%\subsection{Research Hypotheses}
 %\noindent \textbf{}
-The study tests the following null hypotheses at a significant level of $\alpha$ = 0.05: 
+%The study tests the following null hypotheses at a %significant level of $\alpha$ = 0.05: 
 
-$H{01}$ : there is no significant difference in classification accuracy between the four algorithm (KNN, TD, NB, LR) on small, medium, and large datasets.
+%$H{01}$ : there is no significant difference in %classification accuracy between the four algorithm %(KNN, TD, NB, LR) on small, medium, and large %datasets.
 
-$H{02}$: there is no significant difference in training time between the four algorithms on small, medium, and large datasets.
+%$H{02}$: there is no significant difference in %training time between the four algorithms on %small, medium, and large datasets.
 
-$H{03}$: there is no statistically relationship between the size of the dataset and classification performance (accuracy and training time) of the four algorithms.
+%$H{03}$: there is no statistically relationship %between the size of the dataset and classification %performance (accuracy and training time) of the %four algorithms.
 
-$H{04}$: there is no algorithm consistently outperforms others in terms of accuracy and training time across all datasets.
+$%H{04}$: there is no algorithm consistently %outperforms others in terms of accuracy and %training time across all datasets.
 
 
 
 \subsection{Brief Methodology Overview}
-This study uses a quantitative experimental design. Four classification algorithms (KNN, Decision Tree, Naïve Bayes, Logistics Regression) will be applied to three standard datasets (Iris, Wine, Wisconsin Breast Cancer). Each dataset will be divided into two sets: a training set 70% and a test set 30%, using random sampling with fixed seed value 42 to ensure reproducibility. Each experimental will be repeated 10 times using different random seed.
-
-Performance will be measured using:
+This study uses a quantitative experimental design. Four classification algorithms (KNN, Decision Tree, Naive Bayes, Logistics Regression) will be applied to three standard datasets (Iris, Wine, Wisconsin Breast Cancer). Each dataset will be divided into two sets: 
+\begin{itemize}
+    \item a training set 70\% and a test set 30\%, using random sampling with fixed seed value 42 to ensure reproducibility. Each experimental will be repeated 10 times using different random seed.
+    \item Performance will be measured using:
 Classification accuracy (using the accuracy score from the Scikit-learn library.
-Training time (using time.time() before and after model.fit())
-All experimental will be performed in python using the Scikit-learn library.
+Training time (using time.time() before and after model.fit()).
+\item All experimental will be performed in python using the Scikit-learn library.
+
+\end{itemize}
 The results will be analysis using descriptive statistics (mean, median, standard deviation) and comparative analysis (t-test, ANOVA) to determine the best performing algorithm for each size of datasets. 
 
 
@@ -197,9 +204,10 @@ Chapter Three: describes the research methodology including the research design,
 \vspace*{\fill}
 \newpage
 \begin{center}
-    \Huge\section {Chapter 2: Literature Review}
+    \Huge\section { Literature Review}
 \end{center}
-\noindent \textbf{This chapter reviews the literature on the selection of machine learning algorithms for classification, with a focus on the relationship between dataset size and algorithm performance. It addresses the “No Free Lunch” theory \cite{Wolpert1997}, the effect of sample size on algorithm performance \cite{Kupidura2024}\cite{Silvey2024}, comparative studies \cite{Ali2006}\cite{Kotsiantis2006}\cite{Sheth2022}, meta-learning approaches \cite{Cenikj2024}\cite{Garouani2024}\cite{Nguyen2024}\cite{Xu2024}, and affect of training set on neural networks \cite{Sug2010}. This chapter concludes by identifying research gaps and presenting conceptual framework.\\}
+\subsection{Introduction}
+This chapter reviews the literature on the selection of machine learning algorithms for classification, with a focus on the relationship between dataset size and algorithm performance. It addresses the “No Free Lunch” theory \cite{Wolpert1997}, the effect of sample size on algorithm performance \cite{Kupidura2024}\cite{Silvey2024}, comparative studies \cite{Ali2006}\cite{Kotsiantis2006}\cite{Sheth2022}, meta-learning approaches \cite{Cenikj2024}\cite{Garouani2024}\cite{Nguyen2024}\cite{Xu2024}, and affect of training set on neural networks \cite{Sug2010}. This chapter concludes by identifying research gaps and presenting conceptual framework.\\
 
 \subsection{No Free Lunch Theory}
 The “No Free Lunch” theory state that no algorithm can outperform all other algorithm in all type of problem \cite{Wolpert1997}. If an algorithm performs well in one category of problem, it must perform poorly in another. This mean that there is no single classifier that is the best in the world, and that the performance of algorithm depends on characteristics of the dataset such as its size. The number of its feature, and the distribution of its classes \cite{Ali2006}\cite{Kotsiantis2006}.
@@ -212,14 +220,35 @@ four algorithms were compared (Decision Tree, K-Nearest Neighbor algorithm, Supp
 Meta-learning involves leveraging past experience to recommend algorithm \cite{Garouani2024}. It consists of three stages: meta-feature extraction, a meta-model construction, and algorithm recommendation \cite{Cenikj2024}\cite{Garouani2024}. Meta-feature classified into simple, statistical, and information theory \cite{Cenikj2024}. Other studies used the budget-limited selection learning curves, showing improvement compared to the baseline models \cite{Nguyen2024}. Some studies proposed a two-stage CNN-HT framework achieving 98.8% accuracy after feature selection.
 
 \subsection{Research Gaps}
-Four research gaps were identified:
+Based on detailed literature reviews, the following research gaps were identified in each study: first study compared the K-Nearest Neighbor (KNN) algorithm with decision trees and random forest on four datasets, but it did not address the effects of dataset size on algorithm performance across small, medium, and large scales \cite{Adhikari2025}. This vulnerability must be addressed by systematically resizing the datasets.\\
+ Another study compared eight algorithms on datasets and established selection rules based on multiple dataset features \cite{Ali2006}. However, these are based on many features, not just the size of the dataset. A simpler rule based solely on sample size is still needed.\\ 
+Third study on meta-learning focused on optimization problems, rather than on simple classification tasks with different dataset sizes \cite{Cenikj2024}. The result cannot be directly applied to traditional classification algorithms. \\
+Fourth study, a review of meta-learning described complex methods that require large computational resources \cite{Garouani2024}. It is not suitable for non-specialist users or environments with limited resources.\\
+ Fifth study is about the selection for classification did not provide simple guidelines for practitioners based on data size \cite{Kotsiantis2006}. It is focused on general rules rather than specifically on the size of the dataset. \\
+Another study for analysis of algorithm sensitivity to sample size focused on satellite imagery, rather than on standard reference datasets \cite{Kupidura2024}. In addition, this study didn’t propose a framework for selecting traditional algorithms such as the K-Nearest Neighbor (KNN) algorithm and the simple Naive Bayes algorithm.\\
+A study that uses learning curves to select algorithm requires meta-learning, which is complex for beginners \cite{Nguyen2024}. A simpler approach is still needed.\\
+ A comparative study of four algorithms on five datasets did not examine the relationship between dataset size and algorithm performance \cite{Sheth2022}. This relationship remains unexplored.\\
+However, a study on sample size requirements identified the needs of logistic regression, random forest, XGBoost, and neural networks but it did not include simple algorithms such as the K Nearest Neighbor (KNN) algorithm and Naive Bayes algorithm \cite{Silvey2024}. Furthermore, the study did not suggest practical guidelines for selecting algorithms based on their size. \\
+The effect of training set size on neural networks focused on neural networks such as the K-Nearest Neighbor (KNN) algorithm, Decision Tree, Naïve Bayes algorithm, and Logistic Regression \cite{Sug2010}.\\
+The “No Free lunch” theory is a theory that proves that there is no single algorithm that is absolutely the best \cite{Wolpert1997}. However, this theory dose not provide practical guidance for choosing an algorithm and a practical application of it is still needed. \\
+The two stage CNN-HT framework for algorithm selection require deep learning, which is computationally expensive for simple tasks, so a lighter alternative is needed \cite{Xu2024}. \\    
+
+Summary of identified gaps, based on the previous analysis, four major research gaps can be summarized as follows: 
 \begin{enumerate}
-    \item Most comparative studies lack a systematic investigation into the effect of dataset size on algorithm performance \cite{Adhikari2025}\cite{Ali2006}\cite{Sheth2022}.
-    \item There are no simple practical guidelines for non-experts to choose algorithms based on data size \cite{Kupidura2024}\cite{Silvey2024}\cite{Wolpert1997}.
-    \item Advanced learning methods are complex and consume many resources \cite{Cenikj2024}\cite{Garouani2024}\cite{Nguyen2024}\cite{Xu2024}.
-    \item There is no integrated framework that provides a clear recommendation across different sample size \cite{Kupidura2024}\cite{Sug2010}.  
+    \item Gap 1 (Lack of systematic research): Most comparative studies \cite{Adhikari2025}\cite{Ali2006}\cite{Sheth2022} have not systematically addressed effect of dataset size on algorithm performance in small, medium, and large dataset.
+    \item Gap 2 (No simple practical guideline): there is no easy-to-use guideline that help non-expert users select an algorithm based solely on dataset size \cite{Kupidura2024}\cite{Silvey2024}\cite{Wolpert1997}.
+    \item Gap 3 (Complexity of current solutions): meta-learning and deep learning \cite{Cenikj2024}\cite{Garouani2024}\cite{Nguyen2024}\cite{Xu2024} are effective, but they are very complex and consume a lot of resources for everyday use.
+    \item Gap 4 (Lack of integrated framework): No study provides clear recommendations on appropriate algorithm for different sample sizes using conventional algorithm \cite{Kupidura2024}\cite{Sug2010}.  
 \end{enumerate}
 This study aims to fill these gaps by comparing four algorithms on three size of datasets and providing simple guidelines for selection.
+
+This study aims to address these gaps by:
+\begin{itemize}
+    \item Comparing four simple algorithms (KNN, Decision Tree, Naive Bayes, and Logistic Regression) across three dataset size (small, medium, and large).
+    \item Providing a simple and practical guide for algorithm selection based solely on dataset size.
+    \item Using standard reference datasets and a simple experimental setup that dose not require complex infrastructure. 
+    \item Offering a clear recommendations for each dataset size category. 
+\end{itemize}
 
 \subsection{Conceptual Framework}
 The conceptual framework includes independent variables (algorithm types: KNN, Decision Tree, Simple Bayes, Logistic Regression; dataset: small =150, medium =178, large=569) and dependent variables (classification accuracy, training time). Simpler algorithms are expected to perform well on small datasets, while more complex algorithms require large samples \cite{Silvey2024}. The training time increase as the complexity of the algorithm increases \cite{Ali2006}\cite{Sheth2022}. The relationship between dataset size and performance is non-linear \cite{Kupidura2024}\cite{Sug2010}.
@@ -240,10 +269,10 @@ The “No Free Lunch” assert that there is no universally optimal algorithm \c
 \vspace*{\fill}
 \newpage
 \begin{center}
-    \Huge\section {Chapter 3: Research Methodology}
+    \Huge\section { Research Methodology}
 \end{center}
 
-\subsection{Nature of the quantitative study}
+\subsection{Introduction}
 This study follows a quantitative approach in the field of computing, where the performance of classification algorithms is transformed into repeatable numerical measurements according to predefined decision rules \cite{Sug2010} \cite{Wolpert1997}. The study compares four classification algorithms (KNN, Decision Tree, Naive Bayes, Logistics Regression) across three datasets of different sizes using two numerical metrics: classification accuracy and training time. According to the classification in supervisor’s guide, this study falls under the machine learning systems track. The numerical results are derived from running machine learning models on standard references datasets, not from human participants of numerical data. The analysis unit is a single run of the algorithm on specific dataset. The observation unit is the recorded performance value (accuracy or training time) for each run. Two main metrics are used: classification accuracy (the percentage of correct predication) and training time (the time in seconds required to train the algorithm).
 
 \subsection{Research Design}
@@ -294,9 +323,10 @@ The optimization of an algorithm is measured based on two main indicators:
 \newpage
 \clearpage
 \begin{center}
-    \large \textbf{Conclusion} 
+    \large \textbf{Summary} 
     \vspace{1 em}
 \end{center}
+\noindent
 This research successfully proposed and evaluated a structured quantitative framework for determining the optimal classification algorithm based on the size of the input data, thus confirming the basic principle of the “No Free Lunch” theory. Using a rigorous standard protocol replicated across ten independent experiments. Four leading algorithms (K-Nearest Neighbor KNN, Decision Tree DT, Naive Bayes NB, and Logistics Regression LR) were tested on small, medium, and large standard datasets. The experimental results yielded the following crucial insights into the framework selection strategy: 
 \begin{itemize}
     \item For small dataset (Iris): KNN emerged as the optimal choice, achieving the highest predicative quality with an average accuracy of 95.56%.
